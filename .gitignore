@@ -30,3 +30,11 @@ fab/
 
 # KiCad local history (KiCad 9+)
 .history/
+# Operating system metadata
+.DS_Store
+._*
+*:Zone.Identifier
+
+# Unused legacy Eclectronics libraries
+/libs/Eclectronics/Eclectronics.lib
+/libs/Eclectronics/Eclectronics.dcm
