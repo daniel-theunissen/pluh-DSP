@@ -11806,7 +11806,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 24.892 110.49 90)
 			(hide yes)
 			(show_name no)
@@ -12134,7 +12134,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 97.4852 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -12216,7 +12216,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 71.882 219.71 90)
 			(hide yes)
 			(show_name no)
@@ -12456,7 +12456,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 344.17 192.532 90)
 			(hide yes)
 			(show_name no)
@@ -12855,7 +12855,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 63.1952 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -12937,7 +12937,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 327.3552 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -13016,7 +13016,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 189.23 203.962 90)
 			(hide yes)
 			(show_name no)
@@ -13254,7 +13254,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 285.4452 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -13414,7 +13414,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 216.8652 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -13496,7 +13496,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 107.442 74.93 90)
 			(hide yes)
 			(show_name no)
@@ -13936,7 +13936,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 315.9252 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -14018,7 +14018,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 270.2052 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -14492,7 +14492,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 137.922 241.3 90)
 			(hide yes)
 			(show_name no)
@@ -15430,7 +15430,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 191.4652 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -15807,7 +15807,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 143.2052 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -16045,7 +16045,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 79.7052 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -16127,7 +16127,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 149.5552 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -16298,7 +16298,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 69.342 26.67 90)
 			(hide yes)
 			(show_name no)
@@ -16378,7 +16378,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 120.65 78.232 90)
 			(hide yes)
 			(show_name no)
@@ -16576,7 +16576,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 120.65 32.512 90)
 			(hide yes)
 			(show_name no)
@@ -16815,7 +16815,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 189.23 198.882 90)
 			(hide yes)
 			(show_name no)
@@ -16897,7 +16897,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 341.3252 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -17216,7 +17216,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 177.4952 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -17376,7 +17376,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 129.032 241.3 90)
 			(hide yes)
 			(show_name no)
@@ -17824,7 +17824,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 218.1352 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -17906,7 +17906,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 271.4752 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -18375,7 +18375,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 82.042 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -19394,7 +19394,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 239.7252 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -19631,7 +19631,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 238.76 235.712 90)
 			(hide yes)
 			(show_name no)
@@ -19713,7 +19713,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 24.892 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -20370,7 +20370,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 352.7552 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -20452,7 +20452,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 314.6552 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -20613,7 +20613,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 345.1352 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -20773,7 +20773,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 229.5652 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -20933,7 +20933,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 50.4952 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -21092,7 +21092,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 246.38 35.052 90)
 			(hide yes)
 			(show_name no)
@@ -21373,7 +21373,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 238.76 225.552 90)
 			(hide yes)
 			(show_name no)
@@ -21455,7 +21455,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 364.1852 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -21537,7 +21537,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 352.7552 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -21855,7 +21855,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 282.9052 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -22595,7 +22595,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 133.0452 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -22915,7 +22915,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 36.5252 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -23242,7 +23242,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 121.412 241.3 90)
 			(hide yes)
 			(show_name no)
@@ -23809,7 +23809,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 301.9552 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -23888,7 +23888,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 238.76 223.012 90)
 			(hide yes)
 			(show_name no)
@@ -23967,7 +23967,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 238.76 228.092 90)
 			(hide yes)
 			(show_name no)
@@ -24303,7 +24303,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 210.5152 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -24385,7 +24385,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 107.442 39.37 90)
 			(hide yes)
 			(show_name no)
@@ -25032,7 +25032,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 361.6452 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -25214,7 +25214,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 197.8152 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -25787,7 +25787,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 69.342 74.93 90)
 			(hide yes)
 			(show_name no)
@@ -25944,7 +25944,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 189.23 201.422 90)
 			(hide yes)
 			(show_name no)
@@ -26428,7 +26428,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 365.4552 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -26509,7 +26509,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 257.81 66.548 90)
 			(hide yes)
 			(show_name no)
@@ -26591,7 +26591,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 211.582 146.05 90)
 			(hide yes)
 			(show_name no)
@@ -26672,7 +26672,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 82.8548 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -26987,7 +26987,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 110.998 60.96 90)
 			(hide yes)
 			(show_name no)
@@ -27068,7 +27068,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 250.19 52.832 90)
 			(hide yes)
 			(show_name no)
@@ -27384,7 +27384,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 301.9552 57.15 0)
 			(hide yes)
 			(show_name no)
