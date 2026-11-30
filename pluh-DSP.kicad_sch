@@ -16460,7 +16460,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "pluh-DSP:Alpha Pot RV16AF-41"
 			(at 109.22 50.8 0)
 			(hide yes)
 			(show_name no)
