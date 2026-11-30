@@ -12692,7 +12692,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Audio:Jack_XLR_Neutrik_NC3FAAH-0_Horizontal"
 			(at 29.21 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -20204,7 +20204,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "pluh-DSP:DLF0004A-MFG"
 			(at 256.54 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -22013,7 +22013,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SON:WSON-6_1.5x1.5mm_P0.5mm"
 			(at 95.25 173.99 0)
 			(hide yes)
 			(show_name no)
