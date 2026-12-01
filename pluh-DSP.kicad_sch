@@ -7979,7 +7979,7 @@
 		(uuid "ab9a783f-89f7-4d6e-b4dc-7d25f7e0701c")
 	)
 	(no_connect
-		(at 243.84 212.09)
+		(at 243.84 207.01)
 		(uuid "b0c5ad14-bf29-4221-99b6-462d4cda3c07")
 	)
 	(no_connect
@@ -8524,7 +8524,7 @@
 	)
 	(wire
 		(pts
-			(xy 374.65 68.58) (xy 384.81 68.58)
+			(xy 374.65 71.12) (xy 384.81 71.12)
 		)
 		(stroke
 			(width 0)
@@ -8994,7 +8994,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 207.01) (xy 223.52 207.01)
+			(xy 243.84 212.09) (xy 223.52 212.09)
 		)
 		(stroke
 			(width 0)
@@ -9264,7 +9264,7 @@
 	)
 	(wire
 		(pts
-			(xy 372.11 55.88) (xy 384.81 55.88)
+			(xy 367.03 66.04) (xy 384.81 66.04)
 		)
 		(stroke
 			(width 0)
@@ -9774,7 +9774,7 @@
 	)
 	(wire
 		(pts
-			(xy 369.57 71.12) (xy 384.81 71.12)
+			(xy 369.57 68.58) (xy 384.81 68.58)
 		)
 		(stroke
 			(width 0)
@@ -10694,7 +10694,7 @@
 	)
 	(wire
 		(pts
-			(xy 374.65 66.04) (xy 384.81 66.04)
+			(xy 374.65 55.88) (xy 384.81 55.88)
 		)
 		(stroke
 			(width 0)
@@ -11253,7 +11253,7 @@
 		(uuid "4815f31b-27d7-43c6-9ac6-a19821d42e1c")
 	)
 	(label "FLASH_IO2_ICE"
-		(at 223.52 207.01 0)
+		(at 223.52 212.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11393,7 +11393,7 @@
 		(uuid "865b61bc-51d6-4e83-9dc4-f98c458f06c4")
 	)
 	(label "SI_ICE"
-		(at 374.65 63.5 0)
+		(at 374.65 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11433,7 +11433,7 @@
 		(uuid "96ca41a6-5a50-4498-b02d-0dcc190d94a3")
 	)
 	(label "NRST_ICE"
-		(at 374.65 68.58 0)
+		(at 374.65 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11583,7 +11583,7 @@
 		(uuid "cda3f771-f0a8-4f17-bfd0-db0561751274")
 	)
 	(label "SO_ICE"
-		(at 374.65 60.96 0)
+		(at 374.65 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11603,7 +11603,7 @@
 		(uuid "d27aabe2-69eb-46ea-be19-e21724437b1f")
 	)
 	(label "SSN_ICE"
-		(at 374.65 66.04 0)
+		(at 374.65 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11633,7 +11633,7 @@
 		(uuid "d8793b3d-7769-462a-b6bd-1b7fba0ee960")
 	)
 	(label "ICE_PROG_DONE"
-		(at 369.57 71.12 0)
+		(at 369.57 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12506,7 +12506,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 372.11 55.88 0)
+		(at 367.03 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12517,7 +12517,7 @@
 		(fields_autoplaced yes)
 		(uuid "0db1c83a-515f-42b1-b1da-e46774a8fa7f")
 		(property "Reference" "#PWR041"
-			(at 372.11 62.23 0)
+			(at 367.03 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12528,7 +12528,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 372.11 60.96 0)
+			(at 367.03 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12538,7 +12538,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 372.11 55.88 0)
+			(at 367.03 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12549,7 +12549,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 372.11 55.88 0)
+			(at 367.03 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12560,7 +12560,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 372.11 55.88 0)
+			(at 367.03 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14139,85 +14139,6 @@
 			(project "pluh-DSP"
 				(path "/9a153097-f6e5-4cb8-a13e-a5498f00479c"
 					(reference "#PWR039")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 223.52 199.39 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2a53bece-6f16-4620-8b4b-d82f24617729")
-		(property "Reference" "TP11"
-			(at 226.06 201.4219 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 226.06 203.9619 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 218.44 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 218.44 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 223.52 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b7321efe-3de9-4e3f-b88a-9c4c784f0f58")
-		)
-		(instances
-			(project "pluh-DSP"
-				(path "/9a153097-f6e5-4cb8-a13e-a5498f00479c"
-					(reference "TP11")
 					(unit 1)
 				)
 			)
@@ -17536,7 +17457,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_5.23x5.23mm_P1.27mm"
+		(property "Footprint" "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
 			(at 99.06 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -23285,84 +23206,6 @@
 			(project "pluh-DSP"
 				(path "/9a153097-f6e5-4cb8-a13e-a5498f00479c"
 					(reference "R31")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 285.75 199.39 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c78d5ec4-5ba1-41d4-8b20-3f43bdf3cdbd")
-		(property "Reference" "TP12"
-			(at 276.86 202.9459 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 276.86 205.4859 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 280.67 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 280.67 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 285.75 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "eeb033d4-02ea-45a6-983e-062e90aed6b7")
-		)
-		(instances
-			(project "pluh-DSP"
-				(path "/9a153097-f6e5-4cb8-a13e-a5498f00479c"
-					(reference "TP12")
 					(unit 1)
 				)
 			)

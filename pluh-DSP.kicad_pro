@@ -61,7 +61,7 @@
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
           "min_clearance": 0.5,
-          "min_island_area": 10.0,
+          "min_island_area": 9.99999999996,
           "min_thickness": 0.25,
           "pad_connection": 1,
           "remove_islands": 0,
@@ -76,7 +76,20 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "lib_footprint_mismatch|152293685|112078490|5394dc65-32ca-4bf5-a2a2-79a919988163|00000000-0000-0000-0000-000000000000",
+          "fixed weird corners"
+        ],
+        [
+          "silk_over_copper|145459000|85607000|b3c85e61-2c02-49f6-b967-9ca339836b07|65719285-4805-45bd-92f0-70cc37c36a81",
+          "Silkscreen covered by solder mask"
+        ],
+        [
+          "silk_over_copper|151253000|87246000|0c7d86f2-13a6-4e1a-8f30-ce6e3d5fb624|21bc05bd-94b9-4d74-9fff-2d5c03e073bd",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -210,7 +223,10 @@
         }
       ],
       "track_widths": [
-        0.0
+        0.0,
+        0.1524,
+        0.254,
+        0.508
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -536,7 +552,12 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "Default",
+        "pattern": "/SCK_ICE"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
