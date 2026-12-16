@@ -1,0 +1,53 @@
+# Style for this project's own sources. CubeMX-generated files and vendored code
+# (HAL, TinyUSB) are excluded via .clang-format-ignore -- don't reformat those.
+---
+Language: Cpp            # clang-format uses "Cpp" for C as well
+BasedOnStyle: LLVM
+
+# Indentation
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+IndentCaseLabels: true
+ContinuationIndentWidth: 4
+
+# Braces: functions get { on their own line, everything else keeps it on the same line
+BreakBeforeBraces: Linux
+
+# Keep the short one-liners the code already uses:
+#   if (n > max) n = max;
+#   if (alt != 0) { tud_dfu_finish_flashing(DFU_STATUS_ERR_TARGET); return; }
+AllowShortIfStatementsOnASingleLine: WithoutElse
+AllowShortLoopsOnASingleLine: true
+AllowShortBlocksOnASingleLine: Always
+AllowShortFunctionsOnASingleLine: Empty
+AllowShortCaseLabelsOnASingleLine: false
+
+# Line length and wrapping
+ColumnLimit: 100
+AlignAfterOpenBracket: Align
+BinPackParameters: true
+BinPackArguments: true
+
+# Alignment of #define tables, trailing comments and consecutive assignments
+AlignConsecutiveMacros: Consecutive
+AlignConsecutiveAssignments: Consecutive
+AlignTrailingComments: true
+SpacesBeforeTrailingComments: 2
+AlignEscapedNewlines: Left
+
+# Pointers and casts:  uint8_t *data   (void)x   (uint32_t)p[i]
+PointerAlignment: Right
+DerivePointerAlignment: false
+SpaceAfterCStyleCast: false
+
+# Blank lines
+MaxEmptyLinesToKeep: 1
+KeepEmptyLinesAtTheStartOfBlocks: false
+
+# Leave include order alone (main.h / HAL headers can be order-sensitive),
+# and don't rewrap comments (keeps pin tables and ASCII layouts intact)
+SortIncludes: Never
+IncludeBlocks: Preserve
+ReflowComments: false
+...

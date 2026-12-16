@@ -1,0 +1,11 @@
+# Files clang-format must never touch (needs clang-format 18 or newer).
+# CubeMX regenerates these; reformatting them makes every regeneration a whole-file diff.
+Core/Src/main.c
+Core/Src/stm32g0xx_it.c
+Core/Src/stm32g0xx_hal_msp.c
+Core/Src/system_stm32g0xx.c
+Core/Src/syscalls.c
+Core/Src/sysmem.c
+Core/Inc/main.h
+Core/Inc/stm32g0xx_it.h
+Core/Inc/stm32g0xx_hal_conf.h

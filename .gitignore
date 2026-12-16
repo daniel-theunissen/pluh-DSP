@@ -23,6 +23,9 @@ fp-info-cache
 *.ses
 *-gerbers/
 fab/
+production/
+bom/
+fabrication-toolkit-options.json
 
 # KiCad lock files
 ~*.lck
@@ -38,3 +41,29 @@ fab/
 # Unused legacy Eclectronics libraries
 /libs/Eclectronics/Eclectronics.lib
 /libs/Eclectronics/Eclectronics.dcm
+
+# Misc
+.vscode/
+
+# STM32CubeIDE / CubeMX firmware project
+# Build output (STM32CubeIDE configurations and CMake builds)
+/pluh-DSP-firmware/Debug/
+/pluh-DSP-firmware/Release/
+/pluh-DSP-firmware/build/
+/pluh-DSP-firmware/cmake-build-*/
+# Eclipse workspace metadata (per-user, not part of the project)
+/pluh-DSP-firmware/.metadata/
+/pluh-DSP-firmware/RemoteSystemsTempFiles/
+# Stray compiler/linker artifacts anywhere in the firmware tree
+/pluh-DSP-firmware/**/*.o
+/pluh-DSP-firmware/**/*.d
+/pluh-DSP-firmware/**/*.su
+/pluh-DSP-firmware/**/*.cyclo
+/pluh-DSP-firmware/**/*.elf
+/pluh-DSP-firmware/**/*.map
+/pluh-DSP-firmware/**/*.list
+/pluh-DSP-firmware/**/*.hex
+# CubeMX backup/log files
+/pluh-DSP-firmware/*.ioc.bak
+/pluh-DSP-firmware/MXTmpFiles/
+/pluh-DSP-firmware/*.log
